@@ -17,6 +17,6 @@ This repository contains all code examples and diagrams from my Medium article: 
 
 ```bash
 git clone https://github.com/Fuguator/args_kwargs_article.git
-cd your-repo-name
+cd args_kwargs_article
 python timer_decorator.py
 python inheritance.py
